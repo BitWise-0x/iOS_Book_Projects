@@ -1,5 +1,5 @@
 <h1 align="center">
-  <img src="https://img.shields.io/badge/Swift-F05138?style=for-the-badge&logo=swift&logoColor=white" alt="Swift"/>
+  <img src="https://img.shields.io/badge/Objective--C-000000?style=for-the-badge&logo=apple&logoColor=white" alt="Objective-C"/>
   <img src="https://img.shields.io/badge/iOS-000000?style=for-the-badge&logo=apple&logoColor=white" alt="iOS"/>
   <img src="https://img.shields.io/badge/Xcode-147EFB?style=for-the-badge&logo=xcode&logoColor=white" alt="Xcode"/>
   <br>
@@ -10,19 +10,19 @@
 <p align="center">
   <img src="https://img.shields.io/github/license/BitWise-0x/iOS_Book_Projects?style=flat-square&color=blue" alt="License"/>
   <img src="https://img.shields.io/github/last-commit/BitWise-0x/iOS_Book_Projects?style=flat-square&color=green" alt="Last Commit"/>
-  <img src="https://img.shields.io/badge/language-Swift-F05138?style=flat-square&logo=swift&logoColor=white" alt="Swift"/>
+  <img src="https://img.shields.io/badge/language-Objective--C-000000?style=flat-square&logo=apple&logoColor=white" alt="Objective-C"/>
 </p>
 
 <p align="center">
   Challenge projects from <em>iOS Programming: The Big Nerd Ranch Guide</em> (4th Edition).<br>
-  Chapter-by-chapter exercises covering UIKit, Auto Layout, table views, networking, and core iOS patterns.
+  Objective-C exercises covering views, view controllers, table views, navigation, the camera, and touch events.
 </p>
 
 ---
 
 ## About
 
-This repository contains solutions to the end-of-chapter challenges from the Big Nerd Ranch *iOS Programming* 4th Edition. Each project maps directly to a chapter, progressing from foundational UIKit concepts through data persistence, networking, and advanced interface patterns.
+This repository contains solutions to the end-of-chapter challenges from the Big Nerd Ranch *iOS Programming* 4th Edition. Each folder is a self-contained Xcode project named after its app. The HomeOwner challenge folders end in their chapter number.
 
 <br>
 
@@ -30,10 +30,16 @@ This repository contains solutions to the end-of-chapter challenges from the Big
 
 ```
 iOS_Book_Projects/
-├── Ch01_*/          First iOS Application
-├── Ch02_*/          The Swift Language
-├── ...              Chapter projects follow book order
-└── ChNN_*/          Final chapters
+├── 00-_book Resources/                               Icons and images from the book
+├── iOS_Quiz/                                         First iOS application
+├── iOS_Views_and_the_View_Hierarchy-Hipnosister/     Custom views and drawing
+├── iOS_Views_Pinch_to_Zoom_SILVER_Challenge/         Scroll view zooming
+├── iOS_View_Controllers-HypnoNerd/                   Tab bar, view controllers, local notifications
+├── iOS_HomeOwner_App/                                Table views and navigation
+├── iOS_HomeOwner_App_*_CHAP8/ ... _CHAP11/           HomeOwner challenges, chapters 8 to 11
+├── iOS_TouchEvents_TouchTracker/                     Touch events and gesture recognizers
+├── iOS_TouchEvents_TouchTracker_wCircle_Support/     TouchTracker with circle drawing
+└── xcode6-project-templates-master.zip               Xcode 6 project templates
 ```
 
 <br>
@@ -47,12 +53,12 @@ iOS_Book_Projects/
 ### Toolchain
 
 <img src="https://img.shields.io/badge/Xcode-147EFB?style=flat-square&logo=xcode&logoColor=white" alt="Xcode"/>
-<img src="https://img.shields.io/badge/iOS-12%2B-000000?style=flat-square&logo=apple&logoColor=white" alt="iOS 12+"/>
-<img src="https://img.shields.io/badge/Swift-5-F05138?style=flat-square&logo=swift&logoColor=white" alt="Swift 5"/>
+<img src="https://img.shields.io/badge/iOS-8-000000?style=flat-square&logo=apple&logoColor=white" alt="iOS 8"/>
+<img src="https://img.shields.io/badge/Objective--C-000000?style=flat-square&logo=apple&logoColor=white" alt="Objective-C"/>
 
 - **Xcode** 12 or later
-- **iOS** 12+ deployment target
-- **Swift** 5
+- **iOS** 8 deployment target (8.1 to 8.3)
+- **Objective-C**
 - macOS 11 Big Sur or later (host)
 
 </td>
@@ -62,7 +68,7 @@ iOS_Book_Projects/
 
 ```bash
 # Open in Xcode
-open ChXX_ProjectName/ChXX_ProjectName.xcodeproj
+open iOS_Quiz/iOS_Quiz.xcodeproj
 ```
 
 Select a simulator or connected device in the Xcode toolbar, then press **Run** (`Cmd+R`).
