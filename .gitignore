@@ -5,4 +5,6 @@
 .DS_Store
 iOS_HomeOwner_App/.DS_Store
 .claude/
+.mcp/
+.mcp.json
 CLAUDE.md
