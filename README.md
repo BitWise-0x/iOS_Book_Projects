@@ -56,10 +56,9 @@ iOS_Book_Projects/
 <img src="https://img.shields.io/badge/iOS-8-000000?style=flat-square&logo=apple&logoColor=white" alt="iOS 8"/>
 <img src="https://img.shields.io/badge/Objective--C-000000?style=flat-square&logo=apple&logoColor=white" alt="Objective-C"/>
 
-- **Xcode** 12 or later
-- **iOS** 8 deployment target (8.1 to 8.3)
+- **Xcode** 27 on macOS 26.6 or later
+- **iOS** 15.0 or later deployment target (the projects are set to 8.1 to 8.3)
 - **Objective-C**
-- macOS 11 Big Sur or later (host)
 
 </td>
 <td width="50%" valign="top">
@@ -71,11 +70,13 @@ iOS_Book_Projects/
 open iOS_Quiz/iOS_Quiz.xcodeproj
 ```
 
-Select a simulator or connected device in the Xcode toolbar, then press **Run** (`Cmd+R`).
+Set **iOS Deployment Target** to 15.0 in the build settings, select a simulator or connected device in the Xcode toolbar, then press **Run** (`Cmd+R`).
 
 </td>
 </tr>
 </table>
+
+`iOS_HomeOwner_App` and the chapter 10 HomeOwner challenge do not compile with Xcode 27. The first has syntax errors in `ZGCImageStore.m`, and the second uses `UISearchDisplayController`, which is unavailable from iOS 13.
 
 <br>
 
